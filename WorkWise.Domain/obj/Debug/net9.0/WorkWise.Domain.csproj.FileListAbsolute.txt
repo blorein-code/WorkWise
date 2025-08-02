@@ -1,0 +1,11 @@
+/Users/berke/WorkWise/WorkWise.Domain/bin/Debug/net9.0/WorkWise.Domain.deps.json
+/Users/berke/WorkWise/WorkWise.Domain/bin/Debug/net9.0/WorkWise.Domain.dll
+/Users/berke/WorkWise/WorkWise.Domain/bin/Debug/net9.0/WorkWise.Domain.pdb
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.AssemblyInfoInputs.cache
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.AssemblyInfo.cs
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.csproj.CoreCompileInputs.cache
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.dll
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/refint/WorkWise.Domain.dll
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/WorkWise.Domain.pdb
+/Users/berke/WorkWise/WorkWise.Domain/obj/Debug/net9.0/ref/WorkWise.Domain.dll

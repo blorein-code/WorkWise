@@ -1,0 +1,17 @@
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Infrastructure.deps.json
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Infrastructure.runtimeconfig.json
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Infrastructure.dll
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Infrastructure.pdb
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Domain.dll
+/Users/berke/WorkWise/WorkWise.Infrastructure/bin/Debug/net9.0/WorkWise.Domain.pdb
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.csproj.AssemblyReference.cache
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.AssemblyInfoInputs.cache
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.AssemblyInfo.cs
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.2C09376F.Up2Date
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.dll
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/refint/WorkWise.Infrastructure.dll
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.pdb
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/WorkWise.Infrastructure.genruntimeconfig.cache
+/Users/berke/WorkWise/WorkWise.Infrastructure/obj/Debug/net9.0/ref/WorkWise.Infrastructure.dll
